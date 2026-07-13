@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevConnect Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            DevConnect
+        </div>
+        <div class="stats">
+            <div class="stat-card">
+                <h3 id="totalUsers">0</h3>
+                <p>Total Users</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="favoriteUsers">0</h3>
+                <p>Favorites</p>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Discover Developers</h1>
+            <p>
+                Explore profiles, search users and manage your favorite developers.
+            </p>
+            <div class="controls">
+                <input 
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search users..."
+                >
+                <button id="loadBtn">
+                    Load Users
+                </button>
+            </div>
+        </section>
+        <section id="loading" class="hidden loading-section">
+            <div class="loader"></div>
+            <p>
+                Loading users...
+            </p>
+        </section>
+        <section id="errorBox" class="hidden error-section">
+            <h2>
+                Something went wrong
+            </h2>
+            <p>
+                Unable to fetch users. Please try again.
+            </p>
+            <button id="retryBtn">
+                Retry
+            </button>
+        </section>
+        <section id="usersContainer" class="users-grid">
+        </section>
+        <div id="profileModal" class="modal hidden">
+            <div class="modal-content">
+                <button id="closeModal" class="close-btn">
+                    ×
+                </button>
+                <div id="profileDetails">
+                </div>
+            </div>
+        </div>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
